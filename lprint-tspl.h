@@ -14,6 +14,8 @@
    "MFG:Marklife ;MDL:X4;CMD:XPP,XL;", NULL },
 { "tspl_phomemo-pm-241-bt_203dpi", "Phomemo PM-241-BT",
    "MFG:;MDL:PM-241-BT;CMD:XPP,XL;", NULL },
+{ "tspl_arkscan-2054k_203dpi", "Arkscan 2054K",
+   "MFG:4BARCODE;CMD:CEZD;MDL:4B-2054K;", NULL },
 { "tspl_300dpi",		"300dpi TSPL Label Printer", NULL, NULL },
 { "tspl__vevor-y428bt_300dpi",	"Vevor Y428BT Label Printer",
    "MFG:VEVOR ;CMD: ;MODEL:Y428BT;DES:LabelPrinter;", NULL },
